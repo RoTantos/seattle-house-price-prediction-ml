@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+seaborn
+joblib
+streamlit-dynamic-filters
+streamlit-option-menu
+scikit-learn==1.6.1
+pyarrow
